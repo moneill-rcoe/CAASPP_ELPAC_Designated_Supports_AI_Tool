@@ -1,0 +1,63 @@
+Source: csaresources.pdf
+
+=== PDF page 1 ===
+2026–27 California Student Assessment Accessibility
+Graphic for the California Spanish Assessment
+
+Unless noted in parentheses, the listed resources may be used in all performance areas:
+Listening (L), Reading (R), Writing (W), and Speaking (S—high school only).
+
+                        Resources Available to All Students
+               Universal Tools                         Designated Supports
+    Embedded          Non-Embedded      Embedded          Non-Embedded
+     Breaks                Breaks                 Color contrast            Amplification
+      Digital notepad          Scratch paper          Masking                 Magnification
+     Expandable items                         Mouse pointer          Medical supports
+                                                              (size and color)           (restricted     Expandable
+                                                                                         settings)      passages                                           Print size
+                                                                       Noise buffers      Highlighter                                      Streamline
+                                                             Read aloud     Keyboard                                       Text-to-speech
+                                                                                       (not reading       navigation                                          (not reading
+                                                                         passages)                                                   passages)     Line reader
+                                                                             Scribe (L, R)                                                  Turn off any     Mark for review
+                                                          universal tool(s)       Sensory items
+     Spanish glossary
+                                                                        Separate setting
+      Spell check
+                                                                                    Simplified test
+     Strikethrough                                                                                       directions
+    Zoom (in or out)
+
+
+
+
+  Available to Students with an Individualized Education Program (IEP) or Section 504 Plan
+
+            Accommodations                           Unlisted Resources
+    Embedded         Non-Embedded          To obtain approval to use an unlisted
+                                                        resource, a local educational agency may     Audio transcript        Alternate response
+       (includes braille       options                  submit a request in the Test Operations
+        transcript)(L)                             Management System on behalf of a                                Braille
+                                                       student with a disability, 10 business days      Braille                          Print-on-demand      (embossed and                                       prior to administering the online test.
+                     Read aloud       refreshable)
+                              (reading
+     Closed-captioning                           passages, R)
+        (L)
+                           Scribe (W)
+    Speech to text
+                       Speech to text       (Spanish)
+                             (Spanish)
+     Text-to-speech
+                      Word completion       (reading
+      passages, R)
+    Word completion
+
+
+
+
+
+                                                                         California Department of Education
+                                                                             June 2026
+
+Refer to the California Department of Education CA Assessment Accessibility Resources Matrix web page
+for additional information.

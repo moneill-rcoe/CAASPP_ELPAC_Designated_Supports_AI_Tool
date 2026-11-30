@@ -1,0 +1,51 @@
+Source: scienceresources.pdf
+
+=== PDF page 1 ===
+2026–27 California Student Assessment Accessibility
+Graphic for Science
+
+
+                        Resources Available to All Students
+
+           Universal Tools                         Designated Supports
+  Embedded       Science charts2     Embedded        Turn off any       Science charts 2
+                                                                   universal            (state-   Breaks           Science tools2       100s number
+                                                                           tool(s)            approved)                                                table   Calculator1,2        Spell check2
+                                                                                Scribe                                          Color contrast     Non-Embedded   Digital notepad    Strikethrough
+                                                                        Sensory items                                      Dual-Language    100s number   English            Writing tools 2
+                                              Translations         table            Separate     glossary2           (specific items)
+                                     and Translated                           setting   Expandable     Zoom (in or out)                            Amplification                                               Directions in                                                                                        Simplified test    items                                                        Calculator1                                          Spanish2                Non-Embedded                                                  directions   Expandable                                               Color overlay2,3                                      Masking                   Breaks                                                     Translated test    passages                                                                Magnification                        2                                 Mouse pointer                             directions                     Scratch paper   Highlighter                                                 (size and color)   Medical           (PDFs
+   Keyboard                                                   supports            available)                                                 Multiplication     navigation                                                         (restricted                                                table                                 Translations
+   Line reader                                                        settings)           (glossary)                                                 Print size                                                          2
+  Mark for review                                                   Multiplication       (PDFs                                          Streamline                  2                                                       table               available)   Math tools                                            Text-to-speech2     (that is,                                               Noise buffers
+                                           Text-to-speech in    embedded                                     Read aloud                                          Spanish2      ruler,                                                 Read aloud in    embedded                             Translations                                                          Spanish     protractor)                                 (glossary)2
+
+
+  Available to Students with an Individualized Education Program (IEP) or Section 504 Plan
+
+           Accommodations                           Unlisted Resources
+
+    Embedded            Braille2              To obtain approval to use an unlisted resource, a
+     American Sign        Large-print              local educational agency may submit a request
+      Language2           special form2           in the Test Operations Management System on
+                2                                       behalf of a student with a disability, 10 business      Braille                 Print-on-
+      (embossed        demand            days prior to administering the online test.
+      and                                           2                           Speech-to-text
+       refreshable)                             (English and                                                   Alternate Assessment Resources     Speech-to-text2        Spanish)
+    Word             Word                       All eligible students shall have any instructional
+       completion2          completion2          supports and/or accommodations, including
+                                                   the language of instruction, used in their daily    Non-Embedded
+                                                         instruction in accordance with each student’s IEP.    Abacus                                            Depending on the student’s disability or needs, the
+      Alternate                                                        California Alternate Assessments (CAAs) may or      response                                     may not include the student’s independent use of       options                                                   the testing interface. Because the CAAs are given
+                                                        to students one-on-one by a test examiner, some
+
+
+ 1 Basic calculator for grade five; scientific calculator for
+  grade eight and high school.
+ 2 Resource not available for the CAAs.
+ 3 Available only for the paper-pencil test.
+                                                                         California Department of Education
+                                                                             June 2026
+
+Refer to the California Department of Education CA Assessment Accessibility Resources Matrix web page
+for additional information.

@@ -1,0 +1,79 @@
+[
+  {
+    "filename": "Accessibility Support Implementation Insights (2026-27).md",
+    "sha256": "dcb065c503019d7939b15c89f7e58dfc961708cf0bdf1f6eb411f69e96f05661",
+    "classification": "Contributed implementation insights; not official guidance",
+    "text_companion": "Accessibility Support Implementation Insights (2026-27).txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "CA-Accessibility-Matrix-26-27.docx",
+    "sha256": "87621a1aba0ead45f1d71080aed632630ed2aae2f03e7e445e689c7c46794087",
+    "classification": "Official source supplied by the user",
+    "text_companion": "CA-Accessibility-Matrix-26-27.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "caasppmatchingtool.pdf",
+    "sha256": "2e87634cd43999824f2ab58223f1d518ae43de19c7eafcfcae2c65fdc22da954",
+    "classification": "Official source supplied by the user",
+    "text_companion": "caasppmatchingtool.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "csaresources.pdf",
+    "sha256": "644a7778998b013e312724b37bce382dfbaed35d097b5aaf84a278b695a43884",
+    "classification": "Official source supplied by the user",
+    "text_companion": "csaresources.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "elaresources.pdf",
+    "sha256": "0ddc4408569ff873a8a6c6106ce7abf4d5afab9789d660cb459476aee0bdb83f",
+    "classification": "Official source supplied by the user",
+    "text_companion": "elaresources.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "elpacmatchingtool.pdf",
+    "sha256": "54c2de50505ee92e6eeb35a56e4cff1a1a3916b1c5761a917d143756635b0f60",
+    "classification": "Official source supplied by the user",
+    "text_companion": "elpacmatchingtool.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "elpacresourcescb.pdf",
+    "sha256": "682ec858a4d7aeeca2c58c987bdecdb51e9ed6ac3efb7a217d41754c47a9e972",
+    "classification": "Official source supplied by the user",
+    "text_companion": "elpacresourcescb.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "elpacresourcespp.pdf",
+    "sha256": "7a9d6cb183e30eb1926bd622fc3639d4142292ecf381d9ebafc34e30fb8d0cda",
+    "classification": "Official source supplied by the user",
+    "text_companion": "elpacresourcespp.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "mathresources.pdf",
+    "sha256": "ffd2c5621e22b7375926cbd1b65a742498acd5b0d29673788dc8d036ea4433f5",
+    "classification": "Official source supplied by the user",
+    "text_companion": "mathresources.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "scienceresources.pdf",
+    "sha256": "8b53cefcd4b6a3619fb752b4dcd0a6292d734dec8376d82b70177651b3694a46",
+    "classification": "Official source supplied by the user",
+    "text_companion": "scienceresources.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  },
+  {
+    "filename": "usability-accessibility-and-accommodations-guidelines.pdf",
+    "sha256": "df74c19c5b1b8c2ef04406bd58eaa392883276c58bc2bd22de7ac325b01127b1",
+    "classification": "Official source supplied by the user",
+    "text_companion": "usability-accessibility-and-accommodations-guidelines.txt",
+    "guidance_year": "2026–27 baseline; confirm document-specific scope"
+  }
+]

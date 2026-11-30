@@ -1,0 +1,19 @@
+{
+  "title": "CAASPP & ELPAC Accessibility",
+  "version": "0.2.0",
+  "prepared": "2026-11-18",
+  "baseline": "2026\u201327",
+  "status": "Internal-review/pilot draft",
+  "source_export": "CAASPP-ELPAC-Accessibility-v0.1.6.zip",
+  "source_export_sha256": "d3ba135df988fe156b16145a5acc71c53e21be5003404445c787ca3843cfc575",
+  "installed_plugin_changed": false,
+  "host_behavior_tests": "Not run",
+  "public_directory_submission": false,
+  "source_documents": 11,
+  "editions": [
+    "chatgpt",
+    "claude",
+    "gemini",
+    "notebook"
+  ]
+}

@@ -1,0 +1,59 @@
+Source: elpacresourcescb.pdf
+
+=== PDF page 1 ===
+      2026–27 California Student Assessment Accessibility
+      Graphic for the Computer-Based English Language
+      Proficiency Assessments for California (ELPAC)
+Unless noted in parentheses, resources may be used in all domains:
+Listening (L), Speaking (S), Reading (R), and Writing (W).
+
+                        Resources Available to All Students
+
+               Universal Tools                       Designated Supports
+
+    Embedded        Non-Embedded        Embedded           Medical supports
+                                                                                          (restricted settings)     Breaks             Breaks                   Color contrast
+                                                                     Noise buffers      Digital notepad       Highlighter (W,           Masking
+                             kindergarten          Mouse pointer        Pause or replay audio2     Expandable items
+                           through grade 2)            (size and color)          (L, S)     Expandable
+                          Oral clarification of       Pause or replay        Print-on-demand      passages
+                                 test directions by          audio                                                                                    2 (L, S)        Read aloud3      Highlighter                            the test examiner                                                            Print size             Sensory Items     Keyboard                in English
+       navigation                                   Streamline            Separate setting                          Scratch paper
+     Line reader1                                 Turn off any             Simplified test                           Test navigation       (grades 2–12)                                    universal tool(s)         directions                              assistant
+     Mark for review1                                                       Translated test                                        Non-Embedded       (grades 2–12)                                                               directions
+                          1                                     Amplification2      Strikethrough                                                          Translated test                                                 Designated       (grades 2–12)                                                               directions in American
+                        2                                        interface              Sign Language or      Writing tools                                                          assistant                                                                        Manually Coded       (grades 3–12)                                                      Magnification            English
+    Zoom (in or out)                                              Masking
+
+
+  Available to Students with an Individualized Education Program (IEP) or Section 504 Plan
+
+            Accommodations                           Unlisted Resources
+
+    Embedded         Non-Embedded          To obtain approval to use an unlisted
+     American Sign         Alternate                   resource, a local educational agency may
+      Language2 (L)        response                submit a request in the Test Operations
+                              options               Management System on behalf of a     Audio transcript
+       (includes braille     American Sign             student with a disability, 10 business days
+        transcript)2          Language                   prior to administering the online ELPAC.
+                2                  or Manually      Braille
+                       Coded English      (embossed and
+                                    (L, S)       refreshable)                                               Domain Exemptions                                  Braille2     Closed-
+       captioning2          Breaks                                             The IEP or Section 504 team may decide to
+     Speech-to-text2        Scribe2(W)                                               exempt a student from a domain if there are
+     Text-to-speech2        Speech-to-text2          no available resources or unlisted resources
+        (S, W)                                                that provide the student access to that
+                                                   domain. To indicate the use of a domain
+                                                     exemption, follow the directions in the test
+                                                           administration manual. Domain exemptions
+                                                      are not applicable for the Alternate ELPAC.
+
+
+
+ 1 Available for all grade levels for the Alternate ELPAC.
+ 2 Resource not available for the Alternate ELPAC.
+ 3 Available only for Writing for Initial and Summative ELPAC,          California Department of Education
+ and for all domains for Alternate ELPAC.                                           June 2026
+
+Refer to the California Department of Education CA Assessment Accessibility Resources Matrix web page
+for additional information.

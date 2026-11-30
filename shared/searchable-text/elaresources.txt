@@ -1,0 +1,57 @@
+Source: elaresources.pdf
+
+=== PDF page 1 ===
+2026–27 California Student Assessment Accessibility
+Graphic for English Language Arts/Literacy
+Unless noted in parentheses, the listed resources may be used in all claims:
+Listening (L), Reading (R), and Writing (W).
+
+                        Resources Available to All Students
+               Universal Tools                         Designated Supports
+    Embedded           Mark for review        Embedded           Medical supports
+                                                         2                                            (restricted    Breaks                  Spell check (W)         Color contrast
+                                                                                       settings)
+      Digital notepad         Strikethrough           Masking
+                                                                      Noise buffers
+     English                 Writing tools 2          Mouse pointer
+                           1,2                                                             Printed test       dictionary  (W)          (specific items)            (size and color)
+                                                                                     directions in
+     English glossary2     Zoom (in or out)           Print size                                                                              English
+     English                                        Streamline                           1,2        Non-Embedded                         Read aloud (not      thesaurus  (W)                                                                  2                                                     Text-to-speech          reading passages)                          Breaks
+    Expandable items                                    (not reading                                                                           Scribe (L, R)                            English                                                  passages)    Expandable                                        1,2                                 dictionary  (W)                            Sensory items
+      passages                                   Turn off any
+                            English                                      Separate setting                                                          universal tool(s)     Global                                                 1,2                    1,2                thesaurus  (W)                                 Simplified test      notes  (W)                                        Non-Embedded                           Scratch paper                                       directions
+     Highlighter                                                         Amplification                                                                            Translated test
+    Keyboard                                                             Bilingual                  directions
+       navigation                                                                     1                                                             dictionary (W)          including American
+     Line reader                                                          Sign Language                                                    Color overlay2,3
+                                                       Magnification
+
+  Available to Students with an Individualized Education Program (IEP) or Section 504 Plan
+
+            Accommodations                           Unlisted Resources
+    Embedded          Non-Embedded        To obtain approval to use an unlisted resource,
+                                            a local educational agency may submit a    American Sign          Alternate response
+     Language 2 (L)          options                request in the Test Operations Management
+                                             System on behalf of a student with a disability,    Audio transcript          Braille2
+                                             10 business days prior to administering the       (includes braille                       2            Large-print        transcript) (L)                                   online test.                               special form
+      Braille 2                   (as available)
+      (embossed and                           Print-on-demand           Alternate Assessment Resources       refreshable)
+                      Read aloud
+     Closed-                       2             (reading                   All eligible students shall have any instructional       captioning (L)                            passages, R)          supports and/or accommodations, including
+     Speech-to-text2                      1                  the language of instruction, used in their daily                            Scribe (W)
+     Text-to-speech 2                                       instruction in accordance with each student’s                             Speech-to-text2       (reading                                          IEP. Depending on the student’s disability or
+                      Word completion2      passages, R)                                needs, the California Alternate Assessments
+    Word completion2                            (CAAs) may or may not include the student’s
+                                                   independent use of the testing interface.
+                                             Because the CAAs are given to students one-
+                                                 on-one by a test examiner, some embedded
+                                                    resources are not provided.
+
+
+1 Available only for full-write performance tasks.
+2 Resource not available for the CAAs.                                                                         California Department of Education
+3 Available only for the paper-pencil test.                                                                             June 2026
+
+Refer to the California Department of Education CA Assessment Accessibility Resources Matrix web page
+for additional information.

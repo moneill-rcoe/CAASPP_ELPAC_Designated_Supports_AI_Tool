@@ -1,0 +1,155 @@
+Source: caasppmatchingtool.pdf
+
+=== PDF page 1 ===
+  CAASPP Student Needs
+       Matching Tool
+
+This document helps educators and individualized education program teams choose the accessibility
+resources for students to use in the classroom and on the California Assessment of Student Performance
+and Progress (CAASPP) assessments. The California Assessment Accessibility Resources Matrix
+includes universal supports available to students that may address some of the student needs identified
+here, however this document lists only the designated supports and accommodations available. There
+are additional universal supports available to students that may address some of these student needs.
+Unless noted in parentheses, the listed resources may be used in all CAASPP assessments: Smarter
+Balanced Assessments for English language arts/literacy (ELA) and mathematics, California Science
+Test (CAST), California Spanish Assessment (CSA), and California Alternate Assessments (CAAs) for
+ELA, mathematics, and science. For more information, visit the
+CAASPP & ELPAC Individual Student Assessment Accessibility Profile (ISAAP) Tool website.
+ Support for Executive Functioning: Attention, Cognition Control,
+ and Processing
+  Designated Supports       • Sensory items        Accommodations
+                                           •  Separate setting     •  Color contrast                                                        •  Large-print special form
+                                           •  Simplified test               (Paper Smarter Balanced     •  Color overlay:
+                                      directions                 Assessments for ELA and     non-embedded (Paper
+      Smarter Balanced            •  Streamline                  mathematics, CAST)
+      Assessments for ELA       •  Text-to-speech                 •  Print-on-demand
+     and mathematics, CAST)    (Smarter Balanced            •  Text-to-speech (Smarter
+     •  Magnification              Assessments for            Balanced Assessments for
+                                 mathematics, CAST,        ELA, CSA passages and     • Masking
+                             and items only for            items)     • Mouse pointer                          ELA and CSA)                                                                                  • Word completion     •  Noise buffers                                           •  Turn off any
+     •  Print size                                     universal tool(s)
+
+ Support for Persistent Calculation Disability, Dyscalculia
+  Designated Supports       •  Multiplication table:    Accommodations
+     • 100s number table:         non-embedded               • 100s number table: non-
+     non-embedded (CAST,      (CAST, CAA for           embedded (Smarter Balanced
+    CAA for Science)             science)                  Assessments for mathematics,
+     •  Calculator:                      •  Patty Paper            CAA for mathematics)
+     non-embedded              (Smarter Balanced           •  Large-print special form
+     (CAST)                   Assessments for            (Paper Smarter Balanced
+                                 mathematics)             Assessments for ELA and     •  Color contrast
+                                            •  Science charts:             mathematics, CAST)     •  Color overlay: non-
+                              non-embedded               •  Multiplication table: non-     embedded (Paper
+                              (CAST)                 embedded (Smarter Balanced      Smarter Balanced
+      Assessments for ELA        •  Separate setting           Assessments for mathematics,
+                                           CAA for mathematics)     and mathematics,             •  Streamline
+     CAST)                                                                 •  Specialized calculator: non-                                            •  Turn off any
+                                                  embedded (Smarter Balanced     • Masking                      universal tool(s)
+                                                       Assessments for mathematics)
+=== PDF page 2 ===
+CAASPP Student Needs Matching Tool, continued
+
+ Support for Reading-Related Disabilities, Print Disabilities, Struggling
+ Readers
+  Designated Supports                   •  Text-to-speech         Accommodations
+     • 100s number table:                   (Smarter Balanced              • 100s number
+     non-embedded (CAST, CAA for       Assessments for                table (Smarter
+      science)                            mathematics, CAST,           Balanced
+                                     and items only for ELA        Assessments for     •  Color contrast
+                                     and CSA                     mathematics)     •  Color overlay:
+                                                        •  Translated test                    •  Print-on-demand     non-embedded (Paper Smarter
+                                                directions in American      Balanced Assessments for ELA                                                 •  Text-to-speech
+                                         Sign Language     and mathematics, CAST)                                           (Smarter
+                                          (Smarter Balanced                                                                   Balanced     • Masking                                      Assessments for ELA                                                                 Assessments
+     •  Print size                        and mathematics)                                                                                          for ELA, CSA
+     •  Printed test directions in English       •  Translations (Spanish         passages and
+      (Smarter Balanced Assessments       dual language)                 items)
+        for ELA and mathematics)           and translated test
+     • Read aloud:                             directions (Smarter
+     non-embedded (items)               Balanced Assessments
+                                                     for mathematics, CAST)     •  Science charts:
+     non-embedded (CAST)                  •  Turn off any universal
+                                                    tool(s)     •  Separate setting
+     •  Streamline
+
+
+ Support for Students Needing Access in Language(s) of Translation
+
+  Designated Supports            • Read aloud in Spanish           Sign Language
+                                     (Smarter Balanced               (Smarter Balanced     •  Bilingual dictionary:                                  Assessments for               Assessments     non-embedded (Smarter                                     mathematics, CAST)                for ELA and      Balanced Assessments                                                                   mathematics)        for ELA)                              •  Separate setting
+                                                                                             •  Translations     •  Dual-language                      •  Simplified test directions:                                                                     (Smarter Balanced       Translations and              non-embedded                                                              Assessments for      Translated Test Directions       •  Streamline                                                                    mathematics, CAST        in Spanish                                                 •  Translated test directions                                                                           glossary)      (Smarter Balanced                                     (Smarter Balanced     Assessments for                                                               •  Turn off any                                  Assessments for ELA,      mathematics, CAST)                                                universal tool(s)                                     mathematics, CAST)
+     •  Printed test directions                                                 •  Translated test
+        in English (Smarter                                          directions in American
+      Balanced Assessments
+        for ELA and mathematics)
+=== PDF page 3 ===
+CAASPP Student Needs Matching Tool, continued
+
+
+ Support for Significant Motor Difficulties and Recent Injury
+
+  Designated Supports              Accommodations
+     • Read aloud (items)                                  •  Alternate response options:
+                                            non-embedded     • Read aloud in Spanish (Smarter
+      Balanced Assessments for                         • Read aloud (Smarter Balanced
+      mathematics, CAST)                       Assessments for ELA, CSA passages)
+     •  Scribe (items)                                         •  Speech-to-text (Smarter Balanced
+                                              assessments for ELA and mathematics,     •  Separate setting
+                                         CAST)     •  Streamline
+                                                                   • Word completion     •  Turn off any universal tool(s)
+
+
+
+ Support for Vision Impairments/Blindness
+
+  Designated Supports     Accommodations
+     •  Calculator (CAST)                  • Abacus (Smarter                •  Print-on-demand
+                                   Balanced Assessments        • Read aloud (Smarter     •  Color contrast
+                                                for mathematics, CAST,       Balanced Assessments     •  Color overlay (Paper                             CAAs for mathematics and      for ELA, CAA for ELA,      Smarter Balanced                                        science)               CSA passages)      Assessments for ELA and
+                                                  •  Alternate response             •  Scribe—full write      mathematics, CAST)
+                                          options: non-embedded       (Smarter Balanced     •  Magnification
+                                                  •  Audio transcript (Smarter      Assessments for ELA,     • Masking                                   Balanced Assessments for   CAA for ELA, CSA)
+     • Mouse pointer                                  ELA, CSA)                       •  Speech-to-text
+     •  Print size                                                  •  Braille (Smarter Balanced      (Smarter Balanced
+     • Read aloud (items)             Assessments for ELA and     Assessments for ELA
+                                     mathematics, CAST, CSA)    and mathematics, CAST,     •  Scribe (items)
+                                                       CSA)                                                  •  Calculator—grades     •  Separate setting
+                                             six through eight and           •  Text-to-speech (Smarter     •  Streamline                                    grade eleven (Smarter        Balanced Assessments
+     •  Text-to-speech (Smarter         Balanced Assessments for      for ELA, CSA passages)
+      Balanced Assessments          mathematics)
+        for ELA and mathematics,                                                  •  Large-print special form     CAST, CSA)                                      (Smarter Balanced
+     •  Turn off any universal           Assessments for ELA and
+        tool(s)                          mathematics, CAST)
+=== PDF page 4 ===
+CAASPP Student Needs Matching Tool, continued
+
+
+ Support for Hearing Impairments and Deafness
+
+  Designated Supports         Accommodations
+     •  Amplification                                 •  Alternate response options: non-embedded
+     •  Color contrast                               • American Sign Language (Smarter Balanced
+                                       Assessments for ELA and mathematics, CAST)     • Masking
+                                                         •  Audio transcript (Smarter Balanced     •  Streamline
+                                       Assessments for ELA, CSA)     •  Turn off any universal
+                                                         •  Closed-captioning (Smarter Balanced        tool(s)
+                                       Assessments for ELA, CSA)
+
+
+
+ Support for Health Monitoring
+
+  Designated Supports         Accommodations
+     •  Color contrast                               •  Alternate response options: non-embedded
+     • Masking                                      • American Sign Language (Smarter Balanced
+                                       Assessments for ELA and mathematics, CAST)     •  Medical supports
+                                                         •  Audio transcript (Smarter Balanced     •  Streamline
+                                       Assessments for ELA, CSA)
+                                                         •  Closed-captioning (Smarter Balanced
+                                       Assessments for ELA, CSA)
+
+
+
+
+
+                                                                      June 2026

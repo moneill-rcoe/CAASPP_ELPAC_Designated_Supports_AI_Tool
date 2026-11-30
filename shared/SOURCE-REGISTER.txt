@@ -1,0 +1,36 @@
+# Source register — CAASPP & ELPAC Accessibility
+
+Kit version: 0.2.0. Baseline: 2026–27. Package prepared November 18, 2026.
+The baseline and original document content have not been refreshed in this release.
+
+Use the applicable California Accessibility Matrix and official assessment-specific guide to verify permission, classification, grade/domain, and administration restrictions. Use matching tools for candidate resources and graphics as quick references, retaining footnotes. The Smarter Balanced guidelines apply to their scope and do not establish every California ELPAC rule.
+
+The implementation-insights companion is independently compiled from contributed practitioner information. It is not an official district, CDE, or ETS publication. Label information from it “Implementation note (contributed)” and verify contested requirements against official sources.
+
+The text companions preserve original titles and physical PDF page markers. Matrix text preserves tables and row order rather than rendered page numbers; cite table/resource names. Prefer original PDFs and DOCX if extraction is unclear.
+
+Website links are pointers, not embedded copies of their destinations. Importing the support page does not import the full Accessibility Guide. Import relevant chapter pages individually. Importing a video directory does not ingest its embedded videos. No video viewing or transcript verification is claimed.
+
+Official guide chapter URLs available for import:
+https://ca-toms-help.ets.org/accessibility-guide/introduction/manual-content/
+https://ca-toms-help.ets.org/accessibility-guide/accessibility-features-caaspp-elpac/designated-supports/
+https://ca-toms-help.ets.org/accessibility-guide/accessibility-features-caaspp-elpac/accommodations/
+
+User-selected entry points:
+https://ca-toms-help.ets.org/accessibility-guide/support/
+https://www.caaspp-elpac.org/resources/preparation/accessibility-resources/resource-videos/
+https://www.caaspp-elpac.org/training-and-communication/training/upcoming-and-on-demand/ar-training-series/
+
+Source documents:
+
+1. Accessibility Support Implementation Insights (2026-27).md — Contributed implementation insights; not official guidance.
+2. CA-Accessibility-Matrix-26-27.docx — Official source supplied by the user.
+3. caasppmatchingtool.pdf — Official source supplied by the user.
+4. csaresources.pdf — Official source supplied by the user.
+5. elaresources.pdf — Official source supplied by the user.
+6. elpacmatchingtool.pdf — Official source supplied by the user.
+7. elpacresourcescb.pdf — Official source supplied by the user.
+8. elpacresourcespp.pdf — Official source supplied by the user.
+9. mathresources.pdf — Official source supplied by the user.
+10. scienceresources.pdf — Official source supplied by the user.
+11. usability-accessibility-and-accommodations-guidelines.pdf — Official source supplied by the user.

@@ -1,0 +1,55 @@
+Source: mathresources.pdf
+
+=== PDF page 1 ===
+2026–27 California Student Assessment Accessibility
+Graphic for Mathematics
+
+
+                        Resources Available to All Students
+
+           Universal Tools                         Designated Supports
+
+   Embedded     Mark for review      Embedded        Turn off any      Read aloud in
+                                             1                                   universal         Spanish    Breaks         Math tools            Color contrast
+                                                                            tool(s)                                                                                 Scribe                    1       (embedded    Calculator                            Dual-language
+                      ruler,embedded       (specific                                 Translations     Non-Embedded   Sensory items                          protractor)      items,                            and Translated                                                                    Amplification      Separate     grades 6–8     Spell check1            Test Directions                                                                                             setting     and 11)                                       in Spanish1       Color overlay1,2                      Strikethrough                                                                                        Simplified test     Digital notepad                      1            Illustration            Illustration                      Writing tools                                                       directions                                               glossaries           glossaries2    English              (specific items)                                                                                  Translated test      glossary1                          Masking            Magnification               Zoom (in or out)                                                   directions
+    Expandable                      Mouse pointer      Medical supports     including
+      items        Non-Embedded          (size and color)      (restricted        American
+                                                                        settings)          Sign    Expandable     Breaks                  Print size
+     passages      Scratch paper         Streamline         Noise buffers      Language
+    Highlighter                                                  Patty Paper        Translations                                            Text-to-speech1                                                                                                 (glossary)1,2    Keyboard                                                    Printed test                                           Text-to-speech      navigation                                                         1          directions in                                                      in Spanish                                                                 English    Line reader                                (items)
+                                                 Read aloud                                             Translations
+                                                 (glossary)1
+
+  Available to Students with an Individualized Education Program (IEP) or Section 504 Plan
+
+            Accommodations                           Unlisted Resources
+
+   Embedded                Braille1                To obtain approval to use an unlisted resource,
+                                            a local educational agency may submit a    100s number table      Specialized
+                               Calculator             request in the Test Operations Management    American Sign
+                                  (specific items,       System on behalf of a student with a disability,     Language1
+                           grades 6–8          10 business days prior to administering the               1     Braille                         and 11)                 online test.     (embossed and
+                              Large-print      refreshable)                                  1                               special form
+     Multiplication table                              (as available)             Alternate Assessment Resources
+    Speech-to-text 1                                Multiplication table
+      (English and                                             All eligible students shall have any instructional
+                           Print-on-demand      Spanish)                                      supports and/or accommodations, including
+                            Speech-to-text 1          the language of instruction, used in their daily   Word completion1
+                               (English and                                                             instruction in accordance with each student’s
+   Non-Embedded         Spanish)                                                         IEP. Depending on the student’s disability or
+    100s number table     Word completion1       needs, the California Alternate Assessments
+    Abacus                                     (CAAs) may or may not include the student’s
+                                                   independent use of the testing interface.     Alternate
+                                             Because the CAAs are given to students one-     response
+      options                                     on-one by a test examiner, some embedded
+                                                    resources are not provided.
+
+
+1 Resource not available for the CAAs.
+2 Available only for the paper-pencil test.
+                                                                         California Department of Education
+                                                                             June 2026
+
+Refer to the California Department of Education CA Assessment Accessibility Resources Matrix web page
+for additional information.
