@@ -2,6 +2,8 @@
 
 Teacher starters and pilot examples for the 2026–27 assessment guidance baseline. Prepared November 20, 2026. These prompts accompany the organization setup kit and do not change its instructions or reference files.
 
+**Want to see an example answer?** Read the [sample prompt and response for an English learner who has difficulty starting to write](SAMPLE-RESPONSE.md).
+
 ## Getting started
 
 Open your organization's configured assistant, skill, Gem, or notebook before using these prompts. In ChatGPT or Claude, select or invoke the installed tool if needed. In a notebook, confirm the intended sources are selected. Ordinary chat without the configured instructions and references may behave differently.

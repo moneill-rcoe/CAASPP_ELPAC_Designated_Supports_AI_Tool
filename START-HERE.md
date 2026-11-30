@@ -4,6 +4,8 @@
 
 This kit lets each organization create and maintain a local assistant using its approved AI platform. It does not require public plugin-directory submission. It does not install, provision, share, or publish anything by itself.
 
+**Preview the experience:** [Sample prompts](CAASPP-ELPAC-Sample-Prompts.md) · [Sample response](SAMPLE-RESPONSE.md)
+
 ## Choose one route
 
 | Your environment | Start here |

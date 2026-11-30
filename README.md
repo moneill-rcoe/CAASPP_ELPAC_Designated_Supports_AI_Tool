@@ -4,6 +4,8 @@ An organization setup kit for an AI assistant that helps California educators ex
 
 **Version 0.2.0 · 2026–27 source baseline · Internal-review/pilot draft**
 
+**See it in use:** [Sample prompts to try](CAASPP-ELPAC-Sample-Prompts.md) · [Sample response: an English learner who has difficulty starting to write](SAMPLE-RESPONSE.md)
+
 ## What it does
 
 The assistant helps match classroom observations and access barriers to possible CAASPP and ELPAC Universal Tools, Designated Supports, and Accommodations. Its instructions call for source citations, brief explanations, and practical cautions about eligibility, assessment applicability, and preparation.
@@ -55,10 +57,10 @@ For a Google-based pilot focused on inspecting supporting source passages, the k
 - `packages/`: four platform ZIPs and their setup pointers.
 - `shared/`: the master instructions, source register, 11 original reference files, searchable companions, and icon.
 - `testing/`: acceptance prompts, feedback form, and response-format sample.
-- [Sample prompts](CAASPP-ELPAC-Sample-Prompts.md), [rollout guidance](START-HERE.md), [release notes](RELEASE-NOTES.md), and the [original validation report](VALIDATION-REPORT.md).
+- [Sample prompts](CAASPP-ELPAC-Sample-Prompts.md), a [worked sample response](SAMPLE-RESPONSE.md), [rollout guidance](START-HERE.md), [release notes](RELEASE-NOTES.md), and the [original validation report](VALIDATION-REPORT.md).
 
 ## About this repository copy
 
-This repository was created from the supplied v0.2.0 organization-kit ZIP on November 30, 2026. This update adds the front-page README and Git file rules, places the supplied sample prompts inside the kit folder, and refreshes the outer checksum list. The platform ZIPs, assistant instructions, and reference documents are unchanged. Their original validation report does not establish that platform behavior was retested for this documentation update.
+This repository was created from the supplied v0.2.0 organization-kit ZIP on November 30, 2026. The documentation updates add the front-page README and Git file rules, place the supplied sample prompts inside the kit folder, add a user-supplied worked response, and refresh the outer checksum list. The platform ZIPs, assistant instructions, and reference documents are unchanged. Their original validation report does not establish that platform behavior was retested for these documentation updates.
 
 `SHA256SUMS.txt` lists file hashes for the distributed kit, excluding itself and Git metadata.

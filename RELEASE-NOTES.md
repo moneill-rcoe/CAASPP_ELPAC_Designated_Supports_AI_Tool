@@ -1,5 +1,12 @@
 # Release notes
 
+## Documentation update — November 30, 2026
+
+- Adds the repository README with purpose, audience, limitations, and complete-kit and platform download choices.
+- Places prominent links to the existing sample prompts and a new worked sample response in the README and start guide.
+- Presents the user-supplied English learner writing example with cleaned citation-link formatting; it is illustrative, not a new platform test or independently verified recommendation.
+- Includes the samples in the complete organization-kit ZIP and refreshes its checksum list. Platform ZIPs, assistant instructions, and reference documents remain unchanged.
+
 ## 0.2.0 — organization setup kit, November 18, 2026
 
 - Builds from CAASPP-ELPAC-Accessibility-v0.1.6.zip; does not update the existing installed plugin.
