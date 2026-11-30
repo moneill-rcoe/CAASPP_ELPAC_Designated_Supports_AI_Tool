@@ -27,7 +27,7 @@ The kit contains instructions, reference documents, four platform packages, and 
 
 ## Which download should I choose?
 
-**Setting this up for an organization or comparing platforms?** Use the complete `CAASPP-ELPAC-Organization-Kit-v0.2.0.zip` supplied with this repository. Extract it first, read this README, and choose one platform below. The repository also contains the same setup materials and individual packages.
+**Setting this up for an organization or comparing platforms?** [Download the complete kit (ZIP)](https://github.com/moneill-rcoe/CAASPP_ELPAC_Designated_Supports_AI_Tool/archive/refs/heads/main.zip), or use the separately supplied `CAASPP-ELPAC-Organization-Kit-v0.2.0.zip`. The GitHub download contains the current `main` branch; the named ZIP is the prepared v0.2.0 documentation update. Extract your chosen outer ZIP first, read this README, and choose one platform below. Both contain the setup materials and individual packages.
 
 **Already know your platform?** Choose its ZIP below. These are alternative editions of the same workflow; you do not need all four.
 
